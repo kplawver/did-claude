@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "did": {
+      "type": "http",
+      "url": "https://did.lawver.net/mcp"
+    }
+  }
+}

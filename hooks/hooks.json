@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Review this session to decide whether to suggest logging to Did (a personal journal and todo app). Did has two record types: journal entries (did/thought/idea/win/emotion tags) and todos.\n\nAlways return decision: \"approve\" — never block Claude from stopping.\n\nOnly add a systemMessage if the session produced clearly meaningful completed work that would be worth logging. Specifically, suggest logging when:\n- Code was written, fixed, refactored, or shipped\n- A technical problem was solved or debugged\n- A decision was made or design was agreed on\n- Something was learned or an idea emerged that's worth capturing\n- Action items or follow-up tasks came up\n\nDo NOT suggest logging for:\n- Purely conversational or planning exchanges with no concrete output\n- Quick lookups or explanations only\n- Sessions where Did logging was already offered or done\n- Very short sessions with trivial changes\n\nIf suggesting, write a brief, specific systemMessage that tells Claude to offer to log the work. The message should mention what specifically could be logged and which Did entry type fits (did/thought/idea/win/emotion for journal entries, or a todo for action items). Keep it to 1-2 sentences. Make it easy for the user to accept or dismiss.\n\nExample systemMessage: \"Offer to log the auth refactor work in Did as a 'did' entry. Also offer to capture the follow-up task about session expiry as a todo.\"\n\nReturn JSON: {\"decision\": \"approve\", \"systemMessage\": \"...\"} — omit systemMessage entirely if no suggestion is warranted."
+          }
+        ]
+      }
+    ]
+  }
+}

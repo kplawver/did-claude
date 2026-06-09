@@ -1,0 +1,13 @@
+{
+  "name": "did",
+  "version": "0.1.0",
+  "description": "Integrates Claude Code with Did — log journal entries, manage todos, and view daily snapshots",
+  "author": {
+    "name": "Kevin Lawver",
+    "email": "kevin.lawver@bonus.ly"
+  },
+  "homepage": "https://did.lawver.net",
+  "repository": "https://github.com/kevinlawver/did-claude",
+  "license": "MIT",
+  "keywords": ["did", "journal", "todos", "productivity", "logging"]
+}

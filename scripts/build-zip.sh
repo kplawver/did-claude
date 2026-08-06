@@ -1,8 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 
-# Build a distributable zip of the did Claude Code plugin.
-# Output: did-<version>.zip in the plugin root directory.
+# Build a distributable zip of the lgbk Claude Code plugin.
+# Output: lgbk-<version>.zip in the plugin root directory.
 # Usage: ./scripts/build-zip.sh [--output /path/to/output.zip]
 
 PLUGIN_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -32,7 +32,7 @@ INCLUDES=(
 )
 
 # Build the zip from the plugin root, using the plugin name as the top-level
-# directory inside the zip (e.g. did/.claude-plugin/plugin.json)
+# directory inside the zip (e.g. lgbk/.claude-plugin/plugin.json)
 TMPDIR_PATH=$(mktemp -d)
 trap 'rm -rf "$TMPDIR_PATH"' EXIT
 
@@ -54,4 +54,4 @@ done
 
 echo "Built: $OUTPUT_PATH"
 echo "Contents:"
-unzip -l "$OUTPUT_PATH" | awk 'NR>3 && /did\// {print "  " $NF}'
+unzip -l "$OUTPUT_PATH" | awk 'NR>3 && /lgbk\// {print "  " $NF}'

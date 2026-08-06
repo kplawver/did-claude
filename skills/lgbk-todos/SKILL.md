@@ -1,22 +1,22 @@
 ---
-name: Did Todos
-description: This skill should be used when the user asks to "add a todo", "remember to do something", "create a task", "complete a todo", "mark a todo done", "check off a task", "update a due date", "move a todo to [date]", "list my todos", "what todos do I have", "what's on my list", or any request to manage tasks in Did. Provides guidance for interacting with Did's todo MCP tools.
+name: lgbk Todos
+description: This skill should be used when the user asks to "add a todo", "remember to do something", "create a task", "complete a todo", "mark a todo done", "check off a task", "update a due date", "move a todo to [date]", "list my todos", "what todos do I have", "what's on my list", or any request to manage tasks in lgbk. Provides guidance for interacting with lgbk's todo MCP tools.
 version: 0.1.0
 ---
 
-# Did Todos
+# lgbk Todos
 
-Did is a personal productivity app that tracks todos and journal entries. This skill covers managing todos via the Did MCP server at `https://did.lawver.net/mcp`.
+lgbk is a personal productivity app that tracks todos and journal entries. This skill covers managing todos via the lgbk MCP server at `https://lgbk.app/mcp`.
 
-The Did MCP server connects via OAuth2. If not yet authenticated, Claude Code will prompt for authorization the first time a Did tool is called.
+The lgbk MCP server connects via OAuth2. If not yet authenticated, Claude Code will prompt for authorization the first time a lgbk tool is called.
 
 ## Todo Concepts
 
 **Due date:** Every todo has a due date (defaults to today). Todos without an explicit date get today's date.
 
-**Rollover:** Incomplete todos automatically roll over to the next day in the Did UI. The `original_due_date` tracks where a todo started; `rolled_over?` is true when `due_date != original_due_date`.
+**Rollover:** Incomplete todos automatically roll over to the next day in the lgbk UI. The `original_due_date` tracks where a todo started; `rolled_over?` is true when `due_date != original_due_date`.
 
-**Hashtags:** Titles can include `#hashtag` tokens — Did extracts these automatically as tags for filtering.
+**Hashtags:** Titles can include `#hashtag` tokens — lgbk extracts these automatically as tags for filtering.
 
 **Completion:** Completing a todo sets `completed: true` and `completed_at` to the current timestamp. Completed todos do not roll over.
 
@@ -86,12 +86,12 @@ Never ask the user to provide an ID — look it up from the list.
 
 When a coding session produces clearly defined next steps (e.g., "I'll fix that tomorrow", "we should also address X"), offer to capture them as todos:
 
-> "Want me to add 'Fix the auth redirect bug' to your Did todos?"
+> "Want me to add 'Fix the auth redirect bug' to your lgbk todos?"
 
 Keep suggestions brief and easy to dismiss. Do not suggest todos for vague or speculative items.
 
 ## Error Handling
 
 - **Todo not found:** Re-fetch the list and try again before surfacing an error to the user.
-- **Invalid date format:** Parse dates naturally ("next Monday" → compute the date) before calling tools; Did expects `YYYY-MM-DD`.
+- **Invalid date format:** Parse dates naturally ("next Monday" → compute the date) before calling tools; lgbk expects `YYYY-MM-DD`.
 - **Already completed:** Acknowledge the status rather than treating it as an error.

@@ -1,13 +1,19 @@
 {
-  "name": "did",
+  "name": "lgbk",
   "version": "0.1.0",
-  "description": "Integrates Claude Code with Did — log journal entries, manage todos, and view daily snapshots",
+  "description": "Integrates Claude Code with lgbk — log journal entries, manage todos, and view daily snapshots",
   "author": {
     "name": "Kevin Lawver",
     "email": "kevin.lawver@bonus.ly"
   },
-  "homepage": "https://did.lawver.net",
-  "repository": "https://github.com/kevinlawver/did-claude",
+  "homepage": "https://lgbk.app",
+  "repository": "https://github.com/kevinlawver/lgbk-claude",
   "license": "MIT",
-  "keywords": ["did", "journal", "todos", "productivity", "logging"]
+  "keywords": [
+    "lgbk",
+    "journal",
+    "todos",
+    "productivity",
+    "logging"
+  ]
 }

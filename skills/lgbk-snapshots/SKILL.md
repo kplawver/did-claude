@@ -1,12 +1,12 @@
 ---
-name: Did Snapshots
-description: This skill should be used when the user asks "what did I do on [date]", "show me yesterday", "what did I accomplish last week", "give me a standup summary", "show my journal for [date]", "what was I working on [timeframe]", "daily summary", "weekly recap", or any request to review past activity in Did across todos and journal entries. Provides guidance for building date-based snapshots from Did's MCP tools.
+name: lgbk Snapshots
+description: This skill should be used when the user asks "what did I do on [date]", "show me yesterday", "what did I accomplish last week", "give me a standup summary", "show my journal for [date]", "what was I working on [timeframe]", "daily summary", "weekly recap", or any request to review past activity in lgbk across todos and journal entries. Provides guidance for building date-based snapshots from lgbk's MCP tools.
 version: 0.1.0
 ---
 
-# Did Snapshots
+# lgbk Snapshots
 
-Snapshots retrieve a picture of what was done at a point in time by combining completed todos and journal entries. This skill covers building date-based views from the Did MCP server at `https://did.lawver.net/mcp`.
+Snapshots retrieve a picture of what was done at a point in time by combining completed todos and journal entries. This skill covers building date-based views from the lgbk MCP server at `https://lgbk.app/mcp`.
 
 ## Available Tools for Snapshots
 
@@ -94,11 +94,11 @@ Always resolve relative dates before calling tools. Common patterns:
 | "last week" | previous Monday through Sunday |
 | "this month" | 1st of current month through today |
 
-Did expects dates as `YYYY-MM-DD`.
+lgbk expects dates as `YYYY-MM-DD`.
 
 ## Handling Sparse Days
 
 If a day has no entries and no completed todos, say so plainly:
-> "Nothing was logged in Did on June 7th."
+> "Nothing was logged in lgbk on June 7th."
 
 Don't pad the response. Offer to check adjacent days if that seems helpful.

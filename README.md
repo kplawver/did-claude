@@ -1,6 +1,6 @@
-# did — Claude Code Plugin
+# lgbk — Claude Code Plugin
 
-A Claude Code plugin that integrates with [Did](https://did.lawver.net) — a personal productivity app for logging journal entries and managing todos.
+A Claude Code plugin that integrates with [lgbk](https://lgbk.app) — a personal productivity app for logging journal entries and managing todos.
 
 ## What it does
 
@@ -11,7 +11,7 @@ A Claude Code plugin that integrates with [Did](https://did.lawver.net) — a pe
 
 ## Requirements
 
-- A Did account at [did.lawver.net](https://did.lawver.net)
+- A lgbk account at [lgbk.app](https://lgbk.app)
 - Claude Code with MCP support
 
 ## Installation
@@ -19,13 +19,13 @@ A Claude Code plugin that integrates with [Did](https://did.lawver.net) — a pe
 Install via the Claude Code plugin system, or clone and point Claude Code at the directory:
 
 ```bash
-git clone https://github.com/kevinlawver/did-claude
-cc --plugin-dir /path/to/did-claude
+git clone https://github.com/kevinlawver/lgbk-claude
+cc --plugin-dir /path/to/lgbk-claude
 ```
 
 ## Authentication
 
-Did uses OAuth2. On first use, Claude Code will prompt you to authorize the connection. Follow the browser prompt to grant access. No API key configuration is required.
+lgbk uses OAuth2. On first use, Claude Code will prompt you to authorize the connection. Follow the browser prompt to grant access. No API key configuration is required.
 
 ## Usage
 
@@ -51,7 +51,7 @@ Journal entries have five types:
 
 ## MCP Tools
 
-This plugin connects to the Did MCP server at `https://did.lawver.net/mcp` and exposes these tools:
+This plugin connects to the lgbk MCP server at `https://lgbk.app/mcp` and exposes these tools:
 
 | Tool | Description |
 |------|-------------|

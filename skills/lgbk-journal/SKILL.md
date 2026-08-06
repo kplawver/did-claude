@@ -1,18 +1,18 @@
 ---
-name: Did Journal
-description: This skill should be used when the user asks to "log this", "log that I did something", "add a journal entry", "log a thought", "log an idea", "log a win", "log how I'm feeling", "write a journal entry", "search my journal", "find entries about X", "delete a journal entry", or any request to read or write journal entries in Did. Provides guidance for interacting with Did's journal entry MCP tools.
+name: lgbk Journal
+description: This skill should be used when the user asks to "log this", "log that I did something", "add a journal entry", "log a thought", "log an idea", "log a win", "log how I'm feeling", "write a journal entry", "search my journal", "find entries about X", "delete a journal entry", or any request to read or write journal entries in lgbk. Provides guidance for interacting with lgbk's journal entry MCP tools.
 version: 0.1.0
 ---
 
-# Did Journal
+# lgbk Journal
 
-Did's journal is a stream-of-thought log for capturing completed work, ideas, thoughts, wins, and emotions. This skill covers managing journal entries via the Did MCP server at `https://did.lawver.net/mcp`.
+lgbk's journal is a stream-of-thought log for capturing completed work, ideas, thoughts, wins, and emotions. This skill covers managing journal entries via the lgbk MCP server at `https://lgbk.app/mcp`.
 
 ## Entry Concepts
 
 **Body:** The full content of the entry. Supports Markdown — use formatting, bullet points, and code blocks freely.
 
-**Tag (entry type):** Every entry has one of five tags. The tag shapes how Did categorizes and displays the entry.
+**Tag (entry type):** Every entry has one of five tags. The tag shapes how lgbk categorizes and displays the entry.
 
 | Tag | Meaning | When to use |
 |-----|---------|-------------|
@@ -24,7 +24,7 @@ Did's journal is a stream-of-thought log for capturing completed work, ideas, th
 
 **posted_on:** Entries are always posted for the current date. There is no way to backdate via the MCP tools.
 
-**Hashtags:** Body text can include `#hashtag` tokens — Did extracts these automatically for filtering.
+**Hashtags:** Body text can include `#hashtag` tokens — lgbk extracts these automatically for filtering.
 
 ## Available Tools
 
@@ -100,7 +100,7 @@ When composing the body for `add_entry`, write as if logging for a future self:
 
 After completing meaningful work in a session, offer to log it:
 
-> "Want me to log what we just did in Did? I can write something like: 'Extracted the payment logic into a service object and added unit tests.'"
+> "Want me to log what we just did in lgbk? I can write something like: 'Extracted the payment logic into a service object and added unit tests.'"
 
 Give a concrete draft — don't just ask "should I log this?". Make it easy to accept, edit, or dismiss. Only suggest logging once per natural work unit, not after every message.
 
